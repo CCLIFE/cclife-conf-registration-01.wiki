@@ -1,12 +1,12 @@
-# Welcome to conference registration project
+### Welcome to conference registration project
 
 This is web application is crated allow participant to enter information to register for gospel conference
 
-## Structure of web application
+#### Structure of web application
 
 ![](https://github.com/CCLIFE/cclife-conf-registration-01/blob/master/docs/1.jpg)
 
-## There are 4 major component 
+#### There are 4 major component 
 
 1. Spring MVC, Webflow components
 
