@@ -1,3 +1,0 @@
-Welcome to conference registration project
-
-{{https://www.dropbox.com/s/qnp1eit1wfcv7mi/Pensive%20Parakeet.jpg?dl=0|Overall structure of application}}
