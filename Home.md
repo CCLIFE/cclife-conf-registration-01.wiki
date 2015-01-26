@@ -4,7 +4,7 @@ This web application is crated allow participant to enter information to registe
 
 #### Structure of web application
 
-![](https://github.com/CCLIFE/cclife-conf-registration-01/blob/master/docs/1.jpg)
+![](https://github.com/CCLIFE/cclife-conf-registration-01/blob/master/docs/images/layers.jpg)
 
 #### There are 4 major component 
 
