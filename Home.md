@@ -1,6 +1,6 @@
 ### Welcome to conference registration project
 
-This is web application is crated allow participant to enter information to register for gospel conference
+This web application is crated allow participant to enter information to register for gospel conference
 
 #### Structure of web application
 
