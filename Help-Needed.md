@@ -1,6 +1,10 @@
 ##### Project assistants + Business Analyst
 * Maintain Github Wiki, documentation, business requirement
 
+##### Web designer
+* HTML, CSS, Images
+* Design layout and contents
+
 ##### Java developer
 * [Sprng framework - MVC, Spring Webflow] (http://spring.io/)
 * Web service, Rest API, SOAP 
