@@ -2,6 +2,14 @@
 
 This web application is crated allow participant to enter information to register for gospel conference
 
+## Use case 
+
+![](https://github.com/CCLIFE/cclife-conf-registration-01/blob/master/docs/images/CCLifeUseCase.jpg)
+
+## UML Activities diagram
+
+![](https://github.com/CCLIFE/cclife-conf-registration-01/blob/master/docs/images/CCLifeActivity.jpg)
+
 #### Structure of web application
 
 ![](https://github.com/CCLIFE/cclife-conf-registration-01/blob/master/docs/images/layers.jpg)
