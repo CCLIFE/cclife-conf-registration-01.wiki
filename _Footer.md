@@ -1,1 +1,1 @@
-Design    Development    Get started
+   [Design](https://github.com/CCLIFE/cclife-conf-registration-01/wiki/A~Design) >>>>>> Development >>>>>> Get started
