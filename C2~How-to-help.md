@@ -1,3 +1,5 @@
+Please contact Cheh Hoo (chehhoo@gmail.com), if you wish to contribute in this project.
+
 ##### Project assistants + Business Analyst
 * Maintain Github Wiki, documentation, business requirement
 
